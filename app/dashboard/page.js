@@ -728,7 +728,7 @@ export default function DashboardPage() {
               Add Post
             </h2>
         
-            <form onSubmit={handleAddPost} className="space-y-4">
+            <form onSubmit={handleAddPost} className="space-y-4 text-black">
               {addPostMessage && (
                 <p
                   className={`text-sm text-center ${
@@ -757,7 +757,7 @@ export default function DashboardPage() {
                 <label className="font-medium">Meta Title:</label>
                 <input
                   type="text"
-                  className="w-full px-3 py-2 border border-gray-500 rounded bg-gray-100"
+                  className="w-full px-3 py-2 border border-gray-500 rounded  bg-gray-100"
                   value={metaTitle}
                   onChange={(e) => setMetaTitle(e.target.value)}
                   placeholder="Enter meta title for SEO"
@@ -877,7 +877,7 @@ export default function DashboardPage() {
               Edit Post
             </h2>
         
-            <form onSubmit={handleUpdatePost} className="space-y-4">
+            <form onSubmit={handleUpdatePost} className="space-y-4 text-black">
         
               <div>
                 <label className="font-medium">Title:</label>
@@ -1091,7 +1091,7 @@ export default function DashboardPage() {
             )}
  
             {editingUser && (
-              <div className="max-w-md mx-auto mt-6 bg-white shadow p-4 rounded">
+              <div className="max-w-md mx-auto mt-6 bg-white shadow p-4 rounded text-black">
                 <h3 className="text-lg font-bold mb-3 text-gray-700">
                   Edit User: {editingUser.username}
                 </h3>
@@ -1156,7 +1156,7 @@ export default function DashboardPage() {
         )}
 
         {currentPage === "category" && (
-          <div className="max-w-3xl mx-auto p-4 bg-white shadow rounded-lg space-y-6 mt-5">
+          <div className="max-w-3xl mx-auto p-4 bg-white shadow rounded-lg space-y-6 mt-5 text-black">
             <h2 className="text-2xl font-bold text-center text-gray-800">Category Management</h2>
         
             <form

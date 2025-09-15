@@ -39,7 +39,7 @@ export default function LoginPage() {
     <div className="min-h-screen flex items-center justify-center bg-gray-100 px-4">
       <form
         onSubmit={handleSubmit}
-        className="bg-white p-8 rounded-xl shadow-md space-y-5 w-full max-w-sm"
+        className="bg-white p-8 rounded-xl shadow-md space-y-5 w-full max-w-sm text-black"
       >
         <div className="space-y-2 text-center">
           <CircleUserRound size={42} className="mx-auto text-indigo-600" />
@@ -59,6 +59,7 @@ export default function LoginPage() {
           <input
             type="text"
             className="w-full px-4 py-2 border rounded-md"
+            placeholder="Enter Your Name"
             value={username}
             onChange={(e) => setUsername(e.target.value)}
             required
@@ -71,6 +72,7 @@ export default function LoginPage() {
           </label>
           <input
             type="password"
+            placeholder="Enter Your Password"
             className="w-full px-4 py-2 border rounded-md"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
